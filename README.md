@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="left">Olá!</h1>
 
-<!--
-**GabrielFVA29/GabrielFVA29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p align="left">Me chamo Gabriel Feitosa, sou estudante de ciências da computação e sou de Recife - Pernambuco </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 align="left">Sobre Mim</h2>
+
+###
+
+<p align="left">✨ Entrei na faculdade em Janeiro de 2026<br>📚 Conheço Python e estou aprendendo JavaScript<br>🎯 Goals:Aprender para virar um bom profissional<br></p>
+
+###
+
+<h2 align="left">Utilizo</h2>
+
+###
+
+<div align="left">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXw1e_BUF94tqvmJWuXqHzbCG-nP0ONdK4rA&s" height="40" alt="Vscode logo"  />
+  <img width="12" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/250px-Python-logo-notext.svg.png" height="40" alt="Python logo"  />
+  <img width="12" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuHnJDLOcdm_0b6N6kNj-1OvO9KhKYgqIy0w&s" height="40" alt="JavaScript logo"  />
+  <img width="12" />
+</div>
+
+###
