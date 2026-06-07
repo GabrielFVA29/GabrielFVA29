@@ -10,7 +10,9 @@
 
 ###
 
-<p align="left">✨ Entrei na faculdade em Janeiro de 2026<br>📚 Conheço Python e estou aprendendo JavaScript<br>🎯 Objetivo:Aprender para virar um bom profissional<br>🔧 Projetos no GitHub: Hyrox Planer (2026)</p>
+<p align="left">✨ Entrei na faculdade em Janeiro de 2026<br>📚 Conheço Python e estou aprendendo JavaScript<br>🎯 Objetivo:Aprender para virar um bom profissional<br>🔧 Projetos no GitHub: Hyrox Planer (2026)
+<br>📘 Falo em Português (PT-BR) e Inglês (ENG)
+</p>
 
 ###
 
